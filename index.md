@@ -6,7 +6,7 @@ I'm currently a Ph.D. student in computer science at [Purdue University](https:/
 
 ## Research Interests
 
-My research focuses on LLM agents, particularly their evaluation, post-training, and self-improvement. I am also interested in applying AI agents to scientific discovery.
+My research focuses on LLM agents, particularly their evaluation, post-training, self-improvement, and agentic formal methods. I am also interested in applying AI agents to scientific discovery.
 
 
 ## Experience
